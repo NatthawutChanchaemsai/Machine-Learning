@@ -2,3 +2,5 @@ __pycache__/
 *.pyc
 data/
 model/*.joblib
+mitbih_train.csv
+mitbih_test.csv
